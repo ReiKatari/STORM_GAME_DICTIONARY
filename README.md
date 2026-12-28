@@ -17,6 +17,22 @@
 
 **STORM GAME DICTIONARY** - специализированная десктопная утилита для ромхакинга и локализации игр, предназначенная для создания и редактирования таблиц символов (.tbl), поиска, декодирования и извлечения текста из игровых ROM-файлов. Программа объединяет многовкладочный редактор таблиц с полной историей отмены и повтора действий, генератор стандартной таблицы ASCII (0x20-0xFF) с откатом изменений, инструменты экспорта и импорта скриптов, автоопределение кодировки, встроенный тестер кодирования и декодирования текста, а также поддержку тем оформления Storm Suite и двуязычный интерфейс (Русский / English).
 
+
+<details>
+<summary><strong>Скриншоты интерфейса</strong></summary>
+
+<p align="center">
+  <img src="assets/screenshots/game_dictionary_day.png" alt="Интерфейс STORM GAME DICTIONARY - game_dictionary_day" width="900"/>
+</p>
+<p align="center">
+  <img src="assets/screenshots/game_dictionary_midnight.png" alt="Интерфейс STORM GAME DICTIONARY - game_dictionary_midnight" width="900"/>
+</p>
+<p align="center">
+  <img src="assets/screenshots/game_dictionary_settings.png" alt="Интерфейс STORM GAME DICTIONARY - game_dictionary_settings" width="900"/>
+</p>
+
+</details>
+
 ## Происхождение и форки
 
 Проект создан в рамках экосистемы Storm Suite как специализированный инструмент ромхакинга и подготовки локализаций для работы с таблицами символов (.tbl) и текстовыми ресурсами игровых ROM-образов.
