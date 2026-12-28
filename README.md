@@ -66,12 +66,12 @@
 
 **Spezialisiertes Werkzeug zum Erstellen von Zeichentabellen (.tbl) sowie zum Suchen, Dekodieren und Extrahieren von Text aus Spiel-ROMs.**
 
-- Zeichentabellen-Editor (.tbl) mit Tabs fuer die gleichzeitige Bearbeitung mehrerer Dateien.
-- ROM-Werkzeuge fuer Textsuche ueber die aktive Tabelle, Skript-Export/-Import und automatische Kodierungserkennung.
-- Vollstaendige Undo/Redo-Historie, ASCII-Generator (0x20-0xFF) und Back-Funktion zum Zuruecksetzen nach der Generierung.
-- Integrierter Sofort-Tester fuer Kodierung/Dekodierung, zweisprachige Oberflaeche (RU/EN) und alle Storm-Suite-Themes.
+- Zeichentabellen-Editor (.tbl) mit Tabs für die gleichzeitige Bearbeitung mehrerer Dateien.
+- ROM-Werkzeuge für Textsuche über die aktive Tabelle, Skript-Export/-Import und automatische Kodierungserkennung.
+- Vollständige Undo/Redo-Historie, ASCII-Generator (0x20-0xFF) und Back-Funktion zum Zurücksetzen nach der Generierung.
+- Integrierter Sofort-Tester für Kodierung/Dekodierung, zweisprachige Oberfläche (RU/EN) und alle Storm-Suite-Themes.
 
-Laden Sie die ausfuehrbare .exe-Datei aus den Releases herunter und starten Sie sie direkt unter Windows.
+Laden Sie die ausführbare .exe-Datei aus den Releases herunter und starten Sie sie direkt unter Windows.
 
 </div>
 
